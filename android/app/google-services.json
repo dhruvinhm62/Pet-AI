@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974569420300",
+    "project_id": "pet-ai-0910",
+    "storage_bucket": "pet-ai-0910.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974569420300:android:a30580d2f7d2a52409e029",
+        "android_client_info": {
+          "package_name": "com.teglax.petai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1km4-r-BDOtVNp5xZ-c2Pgm0OxBV2d9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

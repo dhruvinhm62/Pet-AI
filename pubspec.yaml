@@ -1,0 +1,75 @@
+name: dog_ai_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.22+38
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  google_fonts: ^8.0.2
+  flutter_svg: ^2.2.1
+  flutter_markdown_plus: ^1.0.3
+  url_launcher: ^6.3.2
+  intl: ^0.20.2
+  change_app_package_name: ^1.5.0
+  animated_text_kit: ^4.2.3
+  get: ^4.7.2
+  get_storage: ^2.1.1
+  dartz: ^0.10.1
+  http: ^1.5.0
+  firebase_core: ^4.7.0
+  firebase_messaging: ^16.2.0
+  flutter_secure_storage: ^9.2.4
+  flutter_local_notifications: ^19.4.2
+  shared_preferences: ^2.5.3
+  dio: ^5.9.0
+  fluttertoast: ^9.0.0
+  top_snackbar_flutter: ^3.3.0
+  cached_network_image: ^3.4.1
+  permission_handler: ^12.0.1
+  device_info_plus: ">=12.2.0 <12.4.0"
+  image_picker: ^1.2.0
+  flutter_image_compress: ^2.3.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  flutter_riverpod:
+  riverpod_annotation:
+  purchases_flutter:
+  freezed_annotation:
+  table_calendar: ^3.2.0
+  share_plus: ^12.0.1
+  screenshot: ^3.0.0
+  in_app_review: ^2.0.11
+  lottie: ^3.3.3
+  jumping_dot: ^0.0.7
+  firebase_remote_config: ^6.4.0
+  package_info_plus: ^9.0.1
+  flutter_keyboard_visibility: ^6.0.0
+  record: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # build_runner, riverpod_generator and freezed temporarily removed — Dart 3.9.0 pins meta 1.16.0
+  # which is incompatible with riverpod_generator ^4.0.3 (needs meta ^1.18.0).
+  # The generated .g.dart and .freezed.dart files are already committed; re-add to regenerate code.
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+  - assets/images/
+  - assets/svgs/
+  - assets/json/
+
+  

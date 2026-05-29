@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pet AI",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  "hello": "Hello",
+  "@hello": {
+    "description": "A greeting"
+  }
+}
+

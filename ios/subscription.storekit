@@ -1,0 +1,120 @@
+{
+  "appPolicies" : {
+    "eula" : "",
+    "policies" : [
+      {
+        "locale" : "en_US",
+        "policyText" : "",
+        "policyURL" : ""
+      }
+    ]
+  },
+  "identifier" : "5F1EE1EE",
+  "nonRenewingSubscriptions" : [
+
+  ],
+  "products" : [
+
+  ],
+  "settings" : {
+    "_applicationInternalID" : "6752663608",
+    "_askToBuyEnabled" : false,
+    "_billingGracePeriodEnabled" : false,
+    "_billingIssuesEnabled" : false,
+    "_compatibilityTimeRate" : {
+      "3" : 6
+    },
+    "_developerTeamID" : "FPW4G7X44U",
+    "_disableDialogs" : true,
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 783025021.31266105,
+    "_locale" : "de",
+    "_renewalBillingIssuesEnabled" : false,
+    "_storefront" : "DEU",
+    "_storeKitErrors" : [
+
+    ],
+    "_timeRate" : 1003
+  },
+  "subscriptionGroups" : [
+    {
+      "id" : "21806792",
+      "localizations" : [
+
+      ],
+      "name" : "ReveueCat",
+      "subscriptions" : [
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "34.99",
+          "familyShareable" : false,
+          "groupNumber" : 4,
+          "internalID" : "6754224471",
+          "introductoryOffer" : {
+            "internalID" : "7D75602D",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "Voller Premium-Zugang für 365 Tage",
+              "displayName" : "Jährliches Abo",
+              "locale" : "de"
+            }
+          ],
+          "productID" : "petai.yearly",
+          "recurringSubscriptionPeriod" : "P1Y",
+          "referenceName" : "Jährliches Abo",
+          "subscriptionGroupID" : "21806792",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        },
+        {
+          "adHocOffers" : [
+
+          ],
+          "codeOffers" : [
+
+          ],
+          "displayPrice" : "9.99",
+          "familyShareable" : false,
+          "groupNumber" : 3,
+          "internalID" : "6754224222",
+          "introductoryOffer" : {
+            "internalID" : "BF922AB1",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "free",
+            "subscriptionPeriod" : "P3D"
+          },
+          "localizations" : [
+            {
+              "description" : "Voller Premium-Zugang für 30 Tage",
+              "displayName" : "Monatliches Abo",
+              "locale" : "de"
+            }
+          ],
+          "productID" : "petai.monthly",
+          "recurringSubscriptionPeriod" : "P1M",
+          "referenceName" : "Monatliches Abo",
+          "subscriptionGroupID" : "21806792",
+          "type" : "RecurringSubscription",
+          "winbackOffers" : [
+
+          ]
+        }
+      ]
+    }
+  ],
+  "version" : {
+    "major" : 4,
+    "minor" : 0
+  }
+}
